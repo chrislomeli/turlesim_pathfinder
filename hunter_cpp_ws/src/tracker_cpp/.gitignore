@@ -1,0 +1,22 @@
+# --- Build output (CMake) ---------------------------------------------------
+# Everything under build/ is generated, including the GoogleTest clone that
+# FetchContent pulls into build/_deps — never commit it.
+build/
+
+# CLion's default build dirs (cmake-build-debug, cmake-build-release, ...)
+cmake-build-*/
+
+# CMake stray files if anyone ever configures in-source
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# --- IDE / editor -----------------------------------------------------------
+# JetBrains/CLion project settings (machine-specific)
+.idea/
+.vscode/
+*.swp
+
+# --- macOS ------------------------------------------------------------------
+.DS_Store
