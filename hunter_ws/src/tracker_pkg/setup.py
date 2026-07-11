@@ -13,10 +13,10 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='chrislomeli',
+    maintainer='Chris Lomeli',
     maintainer_email='chrisjlomeli@gmail.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='Turtle-hunting hunter node: drives a turtlesim turtle to chase and catch the nearest target, nearest-first.',
+    license='MIT',
     extras_require={
         'test': [
             'pytest',
